@@ -25,13 +25,13 @@
 
     <!-- English Version for 用腳畫 - GPS Art -->
     <h1 id="gpsart">Privacy Policy</h1>
-    <p><strong>Last Updated: 2026-12-09</strong></p>
+    <p><strong>Last Updated: 2026-12-09</strong> · <a href="#gpsart-zh">中文</a> · <a href="#gpsart-ja">日本語</a></p>
     <p>The application <strong>用腳畫 - GPS Art (Draw by Foot)</strong> turns shapes and text into running routes on real streets. It collects only the data needed to provide its features. Your data is never sold, and it is not used for advertising or tracking.</p>
     <p><strong>Account (optional):</strong> If you sign in with Apple or Google, the app receives your account ID, name and email address through Firebase Authentication (Google). You can use the app without signing in.</p>
     <p><strong>Saved routes:</strong> When you are signed in, the routes you generate (the shape, the route, the location you chose on the map and the time it was created) are stored in Google Cloud Firestore, so you can open them later in “My routes”. Your generation counts are stored there too, with a record of each change (the time, whether a generation or a purchase, the counts before and after, and the transaction ID for purchases) so we can check your count if something goes wrong. If you do not sign in, this data stays on your device.</p>
     <p><strong>Location:</strong> Your device location is used only on your device for navigation, including in the background so voice prompts continue while the screen is locked. Your GPS track is not uploaded.</p>
     <p><strong>Map and road data:</strong> To show maps and generate routes, the app sends the map area you are viewing, and any place name you search for, to map service providers: Esri ArcGIS (map tiles and place search), the Overpass API for OpenStreetMap road data (through our own server on Cloudflare), and Photon and Nominatim (backup place search). These requests do not include your account, but the providers may receive your IP address as part of normal internet traffic.</p>
-    <p><strong>Purchases:</strong> In-app purchases are processed by Apple. The app does not receive your payment information. It stores only the product, the transaction ID and the number of generations added to your account.</p>
+    <p><strong>Purchases:</strong> In-app purchases are processed by Apple. The app does not receive your payment information. It stores only the product, the transaction ID and the number of generations added to your account. Our server checks each purchase with Apple before adding generations. To prevent the same purchase from being added twice, the transaction ID is kept even after you delete your account, together with a one-way hash of the account ID that cannot be used to identify you.</p>
     <p><strong>Contacting us:</strong> If you use “Problem with your route count? Contact us” in the app, your mail app opens a message that already includes your account ID, your current counts, your device type and the time. Nothing is sent until you send the email yourself.</p>
     <p><strong>App integrity:</strong> The app uses Apple App Attest and Firebase App Check to confirm that requests come from the genuine app. This does not identify you.</p>
     <p>This app does not use analytics tools, advertising or cross-app tracking.</p>
@@ -65,12 +65,31 @@
     <p><strong>路線紀錄：</strong>登入後，您生成的路線（圖案、路線、在地圖上選擇的位置和建立時間）會存放在 Google Cloud Firestore，讓您之後在「我的紀錄」中查看。生成次數也存放在那裡，並記錄每次變動（時間、是生成還是購買、變動前後的次數，購買時另有交易編號），次數有問題時方便我們查詢。未登入時，這些資料只會留在您的裝置上。</p>
     <p><strong>位置：</strong>您裝置的位置只在裝置上用於導航，包括在背景使用，讓螢幕鎖定時仍能繼續語音提示。您的 GPS 軌跡不會上傳。</p>
     <p><strong>地圖與道路資料：</strong>為了顯示地圖和生成路線，本應用會把您正在查看的地圖範圍，以及您搜尋的地點名稱，傳送給地圖服務提供者：Esri ArcGIS（地圖圖磚與地點搜尋）、提供 OpenStreetMap 道路資料的 Overpass API（經由我們在 Cloudflare 上的伺服器），以及 Photon 和 Nominatim（備援的地點搜尋）。這些請求不包含您的帳號，但服務提供者可能會因一般網路連線而取得您的 IP 位址。</p>
-    <p><strong>購買：</strong>App 內購買由 Apple 處理，本應用不會取得您的付款資訊，只會保存購買的商品、交易編號以及增加到您帳號的生成次數。</p>
+    <p><strong>購買：</strong>App 內購買由 Apple 處理，本應用不會取得您的付款資訊，只會保存購買的商品、交易編號以及增加到您帳號的生成次數。每筆購買都會先由我們的伺服器向 Apple 確認，才會增加次數。為了避免同一筆購買被重複計算，刪除帳號後仍會保留交易編號，以及一個無法還原、無法用來識別您的帳號雜湊值。</p>
     <p><strong>聯絡我們：</strong>如果您在應用程式中點選「次數有問題？聯絡我們」，郵件 App 會開啟一封已附上您的帳號編號、目前次數、裝置類型和時間的信件。要由您自己按下寄出，資料才會傳送。</p>
     <p><strong>應用程式驗證：</strong>本應用使用 Apple App Attest 與 Firebase App Check，確認請求來自正版應用程式，這不會識別您的身分。</p>
     <p>本應用不使用分析工具、廣告或跨應用程式追蹤。</p>
     <p><strong>刪除資料：</strong>您可以在應用程式中刪除帳號（人像圖示 → 刪除帳號），帳號以及所有路線紀錄、生成次數、次數變動紀錄和購買紀錄都會一併刪除；使用 Apple 登入的帳號，也會一併撤銷本應用的「使用 Apple 登入」授權。您也可以寫信要求我們刪除您的資料。</p>
     <p>如對本政策有任何疑問，歡迎聯絡我們：<strong>bigcattleChao@gmail.com</strong></p>
+
+    <hr>
+
+    <!-- Japanese Version for 用腳畫 - GPS Art -->
+    <h1 id="gpsart-ja" lang="ja">プライバシーポリシー</h1>
+    <div lang="ja">
+    <p><strong>最終更新日：2026-12-09</strong></p>
+    <p>本アプリ <strong>用腳畫 - GPS Art（足でお絵かき）</strong> は、図案や文字を本物の道路上のランニングルートに変換するアプリです。機能の提供に必要なデータのみを収集し、データを販売したり、広告やトラッキングに使用したりすることはありません。</p>
+    <p><strong>アカウント（任意）：</strong>Apple または Google でサインインすると、Firebase Authentication（Google）を通じて、アカウント ID、名前、メールアドレスを取得します。サインインしなくてもアプリを利用できます。</p>
+    <p><strong>ルートの記録：</strong>サインイン中に作成したルート（図案、ルート、地図上で選んだ場所、作成日時）は Google Cloud Firestore に保存され、あとから「マイルート」で開けます。作成回数もそこに保存され、回数を調べられるよう、変動ごとの記録（日時、作成か購入か、変動前後の回数、購入時は取引 ID）も残します。サインインしていない場合、これらのデータは端末内にのみ保存されます。</p>
+    <p><strong>位置情報：</strong>端末の位置情報は、ナビゲーションのために端末内でのみ使用します。画面ロック中も音声案内を続けるため、バックグラウンドでも使用します。GPS の軌跡はアップロードされません。</p>
+    <p><strong>地図・道路データ：</strong>地図の表示とルート作成のため、表示中の地図の範囲と検索した地名を、地図サービス提供者に送信します：Esri ArcGIS（地図タイルと地点検索）、OpenStreetMap の道路データを提供する Overpass API（Cloudflare 上の当社サーバー経由）、Photon と Nominatim（予備の地点検索）。これらのリクエストにアカウント情報は含まれませんが、通常のインターネット通信の一部として、提供者が IP アドレスを受け取る場合があります。</p>
+    <p><strong>購入：</strong>アプリ内課金は Apple が処理し、本アプリが支払い情報を受け取ることはありません。保存するのは、購入した商品、取引 ID、アカウントに追加した作成回数のみです。回数を追加する前に、当社のサーバーが Apple に購入を確認します。同じ購入が二重に計上されないよう、アカウント削除後も取引 ID と、個人を特定できない一方向のアカウントのハッシュ値を保持します。</p>
+    <p><strong>お問い合わせ：</strong>アプリ内の「回数がおかしい？お問い合わせ」を使うと、アカウント ID、現在の回数、端末の種類、日時が入ったメールが作成されます。ご自身で送信するまで、何も送信されません。</p>
+    <p><strong>アプリの正当性確認：</strong>本アプリは Apple App Attest と Firebase App Check を使用して、リクエストが正規のアプリから送られていることを確認します。これによって個人が特定されることはありません。</p>
+    <p>本アプリは、分析ツール、広告、アプリをまたいだトラッキングを使用しません。</p>
+    <p><strong>データの削除：</strong>アプリ内でアカウントを削除できます（人物アイコン → アカウントを削除）。アカウントと、保存したすべてのルート、作成回数、回数の変動記録、購入記録が削除されます。Apple でサインインしていた場合は、本アプリの「Appleでサインイン」の承認も取り消されます。メールでデータの削除を依頼することもできます。</p>
+    <p>本ポリシーに関するお問い合わせ：<strong>bigcattleChao@gmail.com</strong></p>
+    </div>
 
 </body>
 </html>
